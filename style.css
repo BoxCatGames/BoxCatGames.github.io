@@ -212,6 +212,8 @@ select:focus {
     display: block;
     border-radius: 12px;
     transition: transform 0.2s ease, box-shadow 0.2s ease;
+    width: 300px;
+    height: 400px;
 }
 
 .game-card-link:hover,
@@ -229,6 +231,8 @@ select:focus {
     flex-direction: column;
     aspect-ratio: 1 / 1;
     box-shadow: var(--box-shadow);
+    width: 300px;
+    height: 400px;
 }
 
 .game-image-wrapper {
