@@ -320,6 +320,7 @@ select:focus {
     color: var(--primary-color);
 }
 
+.app-description ul,
 .privacy-content ul {
     margin-left: 1.25rem;
     margin-bottom: 1rem;
