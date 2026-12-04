@@ -110,7 +110,6 @@ p {
     color: var(--secondary-color);
     font-size: 1.1rem;
     margin-bottom: 2.5rem;
-    max-width: 400px;
 }
 
 .app-title {
