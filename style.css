@@ -270,6 +270,10 @@ select:focus {
     letter-spacing: 0.05em;
 }
 
+.game-status .released {
+    color: #4caf50;
+}
+
 /* ==========================================================================
    4. App Template-Specific Content Structures
    ========================================================================== */
